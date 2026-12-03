@@ -24,3 +24,12 @@ O projeto aborda análise exploratória e pré-processamento de dados, engenhari
 Projeto de análise exploratória e classificação multiclasse utilizando um conjunto de dados de consumo de energia elétrica em uma instalação industrial. O objetivo é investigar padrões de consumo e características elétricas associados a diferentes níveis de carga (Light Load, Medium Load e Maximum Load), desenvolvendo modelos de Machine Learning para identificar essas categorias.
 
 **Tecnologias:** Python, Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn e XGBoost.
+
+
+### Segmentação de Clientes para Área de Marketing
+
+![Completed](https://img.shields.io/badge/Status-Completed-brightgreen)
+
+Projeto de clusterização utilizando o algoritmo K-Means para segmentar clientes em três grupos com base em idade, renda anual e pontuação de gastos. O trabalho envolve análise exploratória, verificação de valores ausentes, inspeção de valores discrepantes, padronização com StandardScaler e interpretação dos segmentos identificados. Os resultados são exportados para um dataset utilizado posteriormente em um dashboard do Power BI.
+
+**Tecnologias:** Python, Pandas, Matplotlib, Scikit-learn e Microsoft Power BI.
