@@ -26,7 +26,7 @@ A análise exploratória incluiu estatísticas descritivas, verificação de val
 
 ### 2. Padronização e clusterização
 
-Como as variáveis apresentavam escalas diferentes e ausência de outliers, foi aplicado o `StandardScaler`, do Scikit-learn, para padronizar os dados antes da modelagem.
+A análise exploratória indicou que as variáveis apresentavam escalas numéricas diferentes e que não foram identificados outliers nos boxplots. Com base nessas características, foi aplicado o `StandardScaler`, do Scikit-learn, para padronizar os dados antes da modelagem.
 
 Em seguida, foi utilizado o algoritmo **K-Means**, configurado para identificar três grupos (`n_clusters=3`), conforme solicitado.
 
@@ -41,6 +41,14 @@ O dataset com os segmentos identificados foi importado para o Power BI, no qual 
 - **Segmento 2:** amarelo.
 
 ## Visualização
+
+### Distribuição das Variáveis Numéricas
+
+Os boxplots permitem visualizar a distribuição das variáveis idade, renda anual e pontuação de gastos, facilitando a identificação de possíveis valores discrepantes e das diferenças de escala entre elas.
+
+![Distribuição das Variáveis Numéricas](distribuicao_das_variaveis_numericas.png)
+
+### Dashboard de Segmentação de Clientes
 
 ![Dashboard de Segmentação de Clientes](print_dashboard.png)
 
@@ -58,7 +66,7 @@ A clusterização identificou três segmentos entre os 500 clientes analisados:
 | Indicador | Segmento 0 | Segmento 1 | Segmento 2 |
 |---|---:|---:|---:|
 | Clientes | 173 | 185 | 142 |
-| Idade média (anos) | Aproximadamente 56 | Aproximadamente 47 | Aproximadamente 28 |
+| Idade média (anos) | 55,86 | 47,13 | 28,06 |
 | Renda anual média | 54,3 mil | 119,6 mil | 65,2 mil |
 | Pontuação média de gastos | 50,31 | 41,55 | 55,39 |
 
@@ -78,6 +86,7 @@ Essa segmentação permite explorar diferenças entre os grupos e identificar op
 | `dados_clientes.csv` | Dataset original utilizado na análise. |
 | `dados_clientes_com_clusters.csv` | Dataset com os rótulos dos segmentos gerados pelo modelo. |
 | `Segmentacao_de_Clientes_para_Area_de_Marketing.pbix` | Dashboard desenvolvido no Power BI. |
+| `distribuicao_das_variaveis_numericas.png` | Boxplots utilizados na análise exploratória das variáveis. |
 | `print_dashboard.png` | Captura de tela do dashboard. |
 
 ## Como utilizar
