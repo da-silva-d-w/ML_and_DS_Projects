@@ -2,6 +2,8 @@
 
 Projeto desenvolvido por Denis W. da Silva, integrando **Python, Machine Learning e Microsoft Power BI**, com o objetivo de segmentar clientes de acordo com características demográficas e comportamentais, apoiando a análise de perfis e o planejamento de campanhas de marketing. A elaboração deste projeto foi inspirada no Capítulo 16 do curso *Microsoft Power BI Para Business Intelligence e Data Science*, da Data Science Academy (DSA).
 
+_Este projeto também está disponível no repositório [Business Intelligence and Power BI Projects](https://github.com/da-silva-d-w/Projetos-de-Business-Intelligence-Power-BI), com os mesmos arquivos e documentação._
+
 ## Objetivos
 
 - Aplicar técnicas de clusterização para identificar grupos de clientes com características semelhantes.
