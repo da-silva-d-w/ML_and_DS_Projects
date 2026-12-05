@@ -2,8 +2,6 @@
 
 Coleção de projetos práticos voltados à Análise de Dados, Ciência de Dados e Machine Learning, abrangendo diferentes etapas do fluxo de trabalho, como análise exploratória, pré-processamento de dados, engenharia de atributos, desenvolvimento de modelos, avaliação e interpretação de resultados.
 
-> **Status do repositório:** ![Em andamento](https://img.shields.io/badge/Status-Em%20andamento-yellow)
-
 ## Projetos
 
 ### Bank Marketing
@@ -33,3 +31,14 @@ Projeto de análise exploratória e classificação multiclasse utilizando um co
 Projeto de clusterização utilizando o algoritmo K-Means para segmentar clientes em três grupos com base em idade, renda anual e pontuação de gastos. O trabalho envolve análise exploratória, verificação de valores ausentes, inspeção de valores discrepantes, padronização com StandardScaler e interpretação dos segmentos identificados. Os resultados são exportados para um dataset utilizado posteriormente em um dashboard do Power BI.
 
 **Tecnologias:** Python, Pandas, Matplotlib, Scikit-learn e Microsoft Power BI.
+
+
+### Detecção de Anomalias em Transações Financeiras
+
+![Completed](https://img.shields.io/badge/Status-Completed-brightgreen)
+
+Projeto de detecção de anomalias utilizando o algoritmo Isolation Forest em R. O modelo é treinado com dados históricos, gera *Anomaly Scores* para novas transações e aplica um limite de classificação para identificar registros potencialmente atípicos. Os resultados são exportados em CSV e utilizados em um dashboard do Power BI.
+
+**Tecnologias:** R, dplyr, ggplot2, solitude e Microsoft Power BI.
+
+
